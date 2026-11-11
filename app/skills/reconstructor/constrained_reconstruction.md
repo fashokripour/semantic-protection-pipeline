@@ -1,0 +1,1 @@
+Use the transformation rationale as a mapping specification. Never reverse an abstraction using a guess. If the record says a value was generalized but gives no reversible mapping, retain the generalized value or flag that exact reconstruction is impossible.

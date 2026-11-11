@@ -1,0 +1,1 @@
+Preserve the user's requested output type, objective, hard constraints, dependencies, and success criteria. Record every intentional abstraction in the transformation rationale so a later reconstruction can apply it without guessing.

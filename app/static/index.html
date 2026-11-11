@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Semantic Protection Pipeline</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <main class="shell">
+    <header>
+      <div>
+        <h1>Semantic Protection</h1>
+        <p>محیط آزمایشی پردازش امن پرامپت با معماری چندایجنتی</p>
+      </div>
+      <span class="status">API متصل</span>
+    </header>
+    <section class="setup" id="setup">
+      <label>شناسه کاربر <input id="userId" value="demo-user"></label>
+      <label>عنوان گفتگو <input id="chatTitle" value="گفتگوی جدید"></label>
+      <button id="createChat">ایجاد گفتگو</button>
+    </section>
+    <section class="chat">
+      <div id="messages" class="messages">
+        <div class="empty">برای شروع، یک گفتگو ایجاد کنید.</div>
+      </div>
+      <form id="messageForm">
+        <textarea id="prompt" rows="3" placeholder="پیام خود را بنویسید..." disabled></textarea>
+        <button id="sendButton" disabled>ارسال پیام</button>
+      </form>
+    </section>
+    <footer id="runInfo">هر پیام از مسیر Transformer → Judge → Solver → Reconstructor عبور می‌کند.</footer>
+  </main>
+  <script src="/static/app.js"></script>
+</body>
+</html>

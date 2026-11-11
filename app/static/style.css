@@ -1,0 +1,24 @@
+:root { color-scheme: light; font-family: Tahoma, Arial, sans-serif; background: #f4f6fa; color: #182230; }
+* { box-sizing: border-box; }
+body { margin: 0; padding: 28px 14px; }
+.shell { max-width: 900px; margin: auto; background: white; border: 1px solid #e4e8ef; border-radius: 18px; overflow: hidden; box-shadow: 0 12px 40px #1e293b0d; }
+header { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 22px 26px; border-bottom: 1px solid #edf0f4; }
+h1 { margin: 0 0 7px; font-size: 22px; } p { margin: 0; color: #667085; font-size: 13px; }
+.status { background: #e9f8ef; color: #187443; border-radius: 20px; padding: 7px 12px; font-size: 12px; }
+.setup { display: flex; flex-wrap: wrap; gap: 12px; align-items: end; padding: 18px 22px; background: #fafbfc; border-bottom: 1px solid #edf0f4; }
+label { display: grid; gap: 6px; color: #475467; font-size: 12px; flex: 1; min-width: 160px; }
+input, textarea { width: 100%; border: 1px solid #d0d5dd; border-radius: 9px; padding: 10px 12px; font: inherit; font-size: 13px; outline: none; }
+input:focus, textarea:focus { border-color: #5376d9; box-shadow: 0 0 0 3px #5376d91a; }
+button { border: 0; border-radius: 9px; background: #3159c9; color: white; padding: 11px 18px; font: inherit; cursor: pointer; }
+button:disabled { opacity: .45; cursor: not-allowed; }
+.chat { padding: 20px 22px; }
+.messages { min-height: 360px; max-height: 55vh; overflow-y: auto; display: flex; flex-direction: column; gap: 12px; padding-bottom: 18px; }
+.empty { color: #98a2b3; text-align: center; margin: auto; font-size: 13px; }
+.message { max-width: 85%; padding: 12px 15px; border-radius: 13px; white-space: pre-wrap; line-height: 1.9; font-size: 13px; }
+.user { align-self: flex-start; background: #edf2ff; }
+.assistant { align-self: flex-end; background: #f1f8f3; }
+.system { align-self: center; color: #667085; font-size: 12px; }
+form { display: flex; gap: 10px; align-items: end; border-top: 1px solid #edf0f4; padding-top: 16px; }
+textarea { resize: vertical; min-height: 64px; }
+footer { border-top: 1px solid #edf0f4; padding: 14px 22px; color: #667085; font-size: 11px; }
+@media (max-width: 600px) { header { align-items: flex-start; flex-direction: column; } form { flex-direction: column; align-items: stretch; } form button { width: 100%; } }

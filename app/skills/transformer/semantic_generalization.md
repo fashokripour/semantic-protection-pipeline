@@ -1,0 +1,1 @@
+Generalize the semantic structure, not just named entities. Inspect combinations of process type, location, timing, quantities, rare terminology, roles, and causal clues. Prefer ranges, normalized variables, abstract process descriptions, or generic constraints when they preserve the operation.

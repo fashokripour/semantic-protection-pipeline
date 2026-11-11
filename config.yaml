@@ -1,0 +1,55 @@
+app:
+  name: Semantic Protection Pipeline
+  environment: development
+  debug: true
+  max_rewrite_attempts: 3
+  leakage_threshold: 20
+  request_timeout_seconds: 90
+
+database:
+  url: sqlite:///./data/semantic_protection.db
+
+# Configure each agent independently. OpenAI-compatible endpoints are supported.
+# Keep API keys in environment variables, not in this file.
+providers:
+  company_api:
+    type: openai_compatible
+    base_url: https://api.vft.ir/v1
+    api_key_env: VFT_API_KEY
+    timeout_seconds: 90
+
+agents:
+  transformer:
+    provider: company_api
+    model: Qwen3.8-27b
+    temperature: 0.2
+    max_tokens: 3000
+    skills:
+      - semantic_generalization
+      - preserve_task_constraints
+
+  judge:
+    provider: company_api
+    model: Qwen3.8-27b
+    temperature: 0.0
+    max_tokens: 2500
+    skills:
+      - inference_attack
+      - composition_attack
+      - domain_reidentification
+
+  solver:
+    provider: company_api
+    model: Qwen3.8-27b
+    temperature: 0.2
+    max_tokens: 4000
+    skills:
+      - general_problem_solving
+
+  reconstructor:
+    provider: company_api
+    model: Qwen3.8-27b
+    temperature: 0.0
+    max_tokens: 4000
+    skills:
+      - constrained_reconstruction
