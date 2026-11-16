@@ -32,8 +32,10 @@ class TransformerAgent(BaseAgent):
             "memory": memory,
             "previous_judge_feedback": judge_feedback or {},
             "task": (
-                "Transform the prompt while preserving task semantics "
-                "and minimizing inference leakage."
+                "Transform the prompt while preserving task semantics and minimizing "
+                "inference leakage. CRITICAL: Output ONLY a single raw valid JSON object "
+                "(no markdown fences, no commentary) with keys: transformed_prompt, "
+                "transformation_rationale, preserved_constraints, generalized_details, residual_risks."
             ),
         }
 

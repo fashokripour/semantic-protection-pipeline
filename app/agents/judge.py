@@ -37,6 +37,12 @@ class LeakageJudgeAgent(BaseAgent):
             "transformed_prompt_visible_to_external_model": transformed_prompt,
             "transformation_rationale": rationale,
             "judge_memory": memory,
+            "output_requirement": (
+                "Return ONLY a single raw valid JSON object (no markdown fences, "
+                "no commentary) with exact keys: leakage_probability (number 0..100), "
+                "decision ('accept' or 'reject'), leaked_information (array of strings), "
+                "reasoning (string), recommendations (array of strings)."
+            ),
         }
 
         raw = self.call(
