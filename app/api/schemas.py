@@ -29,3 +29,4 @@ class RunResponse(BaseModel):
     message: str | None = None
     accepted_prompt: str | None = None
     judge_score: float | None = None
+    solver_attempts: int | None = None

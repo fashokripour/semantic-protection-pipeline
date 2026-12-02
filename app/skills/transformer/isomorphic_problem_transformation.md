@@ -15,6 +15,7 @@ You are executing **Isomorphic Problem Transformation** (Domain Semantic Decoupl
    - **Zero Source-Domain Leakage:** The transformed prompt must read purely as a genuine, standalone problem in the proxy domain. Never include meta-hints such as *"treat this as an analogy"*, *"this models another system"*, or any leaked source-domain terminology.
 4. **Record Isomorphic Bijection Dictionary:**
    - Document the complete bidirectional dictionary (`Proxy_Concept <-> Original_Domain_Concept`, including units, time lags, and thresholds) in `transformation_rationale` and `generalized_details` so Agent 4 can execute Inverse Semantic Mapping.
+External Fixed-Boundary Rule: When mapping an immutable external counterparty/regulator to an abstract sink (e.g., single downstream aggregator), explicitly state in transformed_prompt that "the downstream aggregator is an external black-box dependency whose internal architecture cannot be modified or sharded; optimization must occur strictly upstream.
 
 ### Examples
 
